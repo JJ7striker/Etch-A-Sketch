@@ -1,0 +1,19 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.grid-divs {
+    display: flex;
+    flex-wrap: wrap;
+    width: 500px;
+    height: auto;
+
+}
+
+.grid_item {
+    border:1px solid #000;
+    background-color: yellow;
+}
